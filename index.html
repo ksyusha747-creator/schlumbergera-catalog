@@ -1,3 +1,4 @@
+html
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -17,13 +18,7 @@
             --border: #f0e1e6;
             --shadow: 0 4px 15px rgba(194, 24, 91, 0.08);
         }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg);
@@ -31,7 +26,6 @@
             line-height: 1.5;
             padding-bottom: 90px;
         }
-
         header {
             background: linear-gradient(135deg, #ad1457 0%, #d81b60 100%);
             color: white;
@@ -39,26 +33,9 @@
             text-align: center;
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
-
-        header h1 {
-            font-size: 1.75rem;
-            margin-bottom: 8px;
-            font-weight: 700;
-        }
-
-        header p {
-            font-size: 1rem;
-            opacity: 0.95;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        .container {
-            max-width: 1140px;
-            margin: 0 auto;
-            padding: 16px;
-        }
-
+        header h1 { font-size: 1.75rem; margin-bottom: 8px; font-weight: 700; }
+        header p { font-size: 1rem; opacity: 0.95; max-width: 600px; margin: 0 auto; }
+        .container { max-width: 1140px; margin: 0 auto; padding: 16px; }
         .info-banner {
             background-color: var(--primary-light);
             border-left: 4px solid var(--primary);
@@ -70,12 +47,7 @@
             gap: 12px;
             font-size: 0.95rem;
         }
-
-        .info-banner span.icon {
-            font-size: 1.3rem;
-            line-height: 1.2;
-        }
-
+        .info-banner span.icon { font-size: 1.3rem; line-height: 1.2; }
         .controls {
             display: flex;
             flex-wrap: wrap;
@@ -84,13 +56,7 @@
             align-items: center;
             justify-content: space-between;
         }
-
-        .search-box {
-            flex: 1;
-            min-width: 240px;
-            position: relative;
-        }
-
+        .search-box { flex: 1; min-width: 240px; position: relative; }
         .search-box input {
             width: 100%;
             padding: 10px 14px;
@@ -98,25 +64,14 @@
             border-radius: 8px;
             font-size: 1rem;
             outline: none;
-            transition: border-color 0.2s;
         }
-
-        .search-box input:focus {
-            border-color: var(--primary);
-        }
-
-        .counter-badge {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            font-weight: 500;
-        }
-
+        .search-box input:focus { border-color: var(--primary); }
+        .counter-badge { font-size: 0.9rem; color: var(--text-muted); font-weight: 500; }
         .catalog-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
             gap: 18px;
         }
-
         .card {
             background: var(--card-bg);
             border: 1px solid var(--border);
@@ -125,13 +80,7 @@
             box-shadow: var(--shadow);
             display: flex;
             flex-direction: column;
-            transition: transform 0.2s ease;
         }
-
-        .card:hover {
-            transform: translateY(-2px);
-        }
-
         .card-img-wrap {
             position: relative;
             width: 100%;
@@ -140,19 +89,12 @@
             cursor: zoom-in;
             overflow: hidden;
         }
-
         .card-img-wrap img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
-            transition: transform 0.3s ease;
         }
-
-        .card-img-wrap:hover img {
-            transform: scale(1.03);
-        }
-
         .lot-number {
             position: absolute;
             top: 8px;
@@ -164,7 +106,6 @@
             padding: 3px 8px;
             border-radius: 6px;
         }
-
         .zoom-hint {
             position: absolute;
             bottom: 8px;
@@ -175,7 +116,6 @@
             padding: 2px 7px;
             border-radius: 5px;
         }
-
         .card-body {
             padding: 14px;
             display: flex;
@@ -184,25 +124,9 @@
             justify-content: space-between;
             gap: 12px;
         }
-
-        .card-title {
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--text);
-        }
-
-        .card-subtitle {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-top: 2px;
-        }
-
-        .btn-group {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
-
+        .card-title { font-size: 1.05rem; font-weight: 700; color: var(--text); }
+        .card-subtitle { font-size: 0.85rem; color: var(--text-muted); margin-top: 2px; }
+        .btn-group { display: flex; flex-direction: column; gap: 6px; }
         .btn-add {
             width: 100%;
             padding: 9px 12px;
@@ -213,24 +137,8 @@
             font-size: 0.9rem;
             font-weight: 600;
             cursor: pointer;
-            transition: all 0.15s;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
         }
-
-        .btn-add:hover {
-            background-color: var(--primary-light);
-        }
-
-        .btn-add.added {
-            background-color: var(--accent);
-            border-color: var(--accent);
-            color: white;
-        }
-
-        /* Блок заказа внизу */
+        .btn-add.added { background-color: var(--accent); border-color: var(--accent); color: white; }
         .order-section {
             margin-top: 40px;
             background: white;
@@ -239,19 +147,8 @@
             padding: 20px;
             box-shadow: var(--shadow);
         }
-
-        .order-section h2 {
-            font-size: 1.35rem;
-            margin-bottom: 8px;
-            color: var(--primary-dark);
-        }
-
-        .order-list {
-            list-style: none;
-            margin: 16px 0;
-            border-top: 1px solid var(--border);
-        }
-
+        .order-section h2 { font-size: 1.35rem; margin-bottom: 8px; color: var(--primary-dark); }
+        .order-list { list-style: none; margin: 16px 0; border-top: 1px solid var(--border); }
         .order-list li {
             display: flex;
             justify-content: space-between;
@@ -260,7 +157,6 @@
             border-bottom: 1px solid var(--border);
             gap: 10px;
         }
-
         .remove-btn {
             background: #ffebee;
             color: #c62828;
@@ -271,14 +167,7 @@
             font-size: 0.85rem;
             font-weight: 600;
         }
-
-        .action-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 14px;
-        }
-
+        .action-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
         .btn-copy {
             background-color: var(--primary);
             color: white;
@@ -291,11 +180,6 @@
             flex: 1;
             min-width: 220px;
         }
-
-        .btn-copy:hover {
-            background-color: var(--primary-dark);
-        }
-
         .btn-clear {
             background-color: #f5f5f5;
             color: var(--text);
@@ -305,7 +189,6 @@
             font-size: 0.95rem;
             cursor: pointer;
         }
-
         .copy-notice {
             display: none;
             margin-top: 12px;
@@ -315,8 +198,6 @@
             border-radius: 8px;
             font-weight: 600;
         }
-
-        /* Плавающая панель снизу */
         .sticky-bar {
             position: fixed;
             bottom: 0;
@@ -329,9 +210,7 @@
             justify-content: space-between;
             align-items: center;
             z-index: 900;
-            box-shadow: 0 -2px 10px rgba(0,0,0,0.15);
         }
-
         .sticky-bar a {
             background-color: var(--primary);
             color: white;
@@ -341,8 +220,6 @@
             font-weight: 600;
             font-size: 0.95rem;
         }
-
-        /* Модальное окно просмотра фото */
         .modal {
             display: none;
             position: fixed;
@@ -354,27 +231,9 @@
             padding: 16px;
             cursor: zoom-out;
         }
-
-        .modal.open {
-            display: flex;
-        }
-
-        .modal img {
-            max-width: 100%;
-            max-height: 90vh;
-            border-radius: 8px;
-            box-shadow: 0 5px 25px rgba(0,0,0,0.5);
-        }
-
-        .modal-close {
-            position: absolute;
-            top: 16px;
-            right: 20px;
-            color: white;
-            font-size: 2rem;
-            font-weight: bold;
-            cursor: pointer;
-        }
+        .modal.open { display: flex; }
+        .modal img { max-width: 100%; max-height: 90vh; border-radius: 8px; }
+        .modal-close { position: absolute; top: 16px; right: 20px; color: white; font-size: 2rem; cursor: pointer; }
     </style>
 </head>
 <body>
@@ -388,4 +247,214 @@
     <div class="info-banner">
         <span class="icon">💡</span>
         <div>
-</html>
+            <strong>Как оформить заказ:</strong> нажмите на фото, чтобы рассмотреть сорт и цену крупнее. Отметьте нужные сорта кнопкой <strong>«+ В список»</strong>, затем внизу страницы нажмите <strong>«Скопировать список заказа»</strong> и отправьте его в наш чат.
+        </div>
+    </div>
+
+    <div class="controls">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Поиск по номеру лота (например: 15)..." oninput="renderCatalog()">
+        </div>
+        <div class="counter-badge" id="catalogCounter">Загрузка сортов...</div>
+    </div>
+
+    <div class="catalog-grid" id="catalogGrid"></div>
+
+    <div class="order-section" id="orderSection">
+        <h2>Ваш выбранный список</h2>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">
+            Нажмите кнопку ниже, чтобы скопировать перечень сортов и вставить в сообщение в чате:
+        </p>
+        <ul class="order-list" id="orderList">
+            <li style="color: var(--text-muted); justify-content: center;">Пока ничего не выбрано</li>
+        </ul>
+        <div class="action-buttons">
+            <button class="btn-copy" onclick="copyOrder()">📋 Скопировать список заказа</button>
+            <button class="btn-clear" onclick="clearOrder()">Очистить</button>
+        </div>
+        <div class="copy-notice" id="copyNotice">
+            ✅ Список скопирован! Теперь просто вставьте его в сообщение в чате.
+        </div>
+    </div>
+</div>
+
+<div class="sticky-bar">
+    <div>Выбрано позиций: <strong id="stickyCount">0</strong></div>
+    <a href="#orderSection">Перейти к списку ↓</a>
+</div>
+
+<div class="modal" id="imgModal" onclick="closeModal()">
+    <span class="modal-close">&times;</span>
+    <img id="modalImg" src="" alt="Увеличенное фото">
+</div>
+
+<script>
+    const imageFiles = [
+        "0a345252-3460-4e31-a714-a30679a85160.jfif",
+
+"0cc62d85-d7c6-4723-b38f-05e922fe0bec.jfif",
+"0e852923-d62e-417e-9339-988f23722510.jfif",
+"1bea865a-050b-470e-9ecc-444978624ee6.jfif",
+"1ca2ddfa-23ed-4a04-8df4-1a520069f12a.jfif",
+"2a89174a-3875-41de-ac1f-9598556555ab.jfif",
+"2d62d96a-8dfc-4103-8559-5a981139f024.jfif",
+"2fde6f68-03d8-4797-8451-c3b08f96af7e.jfif",
+"4b0e6da7-e853-46c9-9fc2-ec3b26396087.jfif",
+"4baeec45-1ecb-4f45-9006-ec7c199f15c7.jfif",
+"4cd97257-3b8a-4608-abe7-2130c7db6b42.jfif",
+"4dfad360-a530-4180-9404-c2a206d5d9b2.jfif",
+"4fa2ecfe-5f3b-4889-97f2-399fd2038850.jfif",
+"4fb51901-e920-4aef-9473-f2a497f95dee.jfif",
+"5a43ada4-871e-423a-aeec-c67ff666761b.jfif",
+"5a57535b-cd12-465e-b0a7-c9c855aeac02.jfif",
+"5b3759d5-7dc4-4307-be8b-d19ee78c3c37.jfif",
+"5c678fdf-13a0-4006-9be9-9a40ee5c137f.jfif",
+"5c754f29-5ec4-4124-bc97-16d61f5e1606.jfif",
+"5e3754db-4094-4f57-a36e-558338c5f1d7.jfif",
+"5e93488d-4d31-40b4-91f5-6431bba26b43.jfif",
+"5f6e8620-fe3e-4881-a760-ff82a44b64d6.jfif",
+"5fc58695-e1ad-4b92-8681-b42895f6a694.jfif",
+"5ff7f7dc-192b-4924-9c68-eaba1545fcfc.jfif",
+"6e8d5d88-5d3d-4681-ad2f-35c8e31ba8bc.jfif",
+"6fc02638-6a20-4c49-bdfa-b46fd05be11b.jfif",
+"7a8e6c0e-c493-4449-9d10-0f100c3b03d7.jfif",
+"7a083d00-fd58-41e5-98ed-0a1c396e28c8.jfif",
+"7a278676-97b5-46e8-9118-43c57922b714.jfif",
+"7b2ba0f9-8f3b-450b-8073-1c99cb3bade1.jfif",
+"7e357db1-ce49-49eb-ae18-9d0150d01f40.jfif",
+"8aa3c2b7-3a59-487c-bc44-1d41a27948cc.jfif",
+"8b3f4da2-3f7f-41e1-8b99-0cf6d1509cb7.jfif",
+"8b614cbb-026e-40a7-8cd5-d197379704e1.jfif",
+"8b947a27-81d4-4e0c-b3ce-27b3029e41cc.jfif",
+"8d5dd603-3166-4dc8-96bd-c95a39d96060.jfif",
+"8d2374b2-d913-4cd9-9b68-d3b635458e22.jfif",
+"8e6ca66e-bde2-4fe9-96e3-ee433dcc35f4.jfif",
+"8e49ed34-3147-45fd-b068-5ab539612a36.jfif",
+"9a40674b-db3e-4fb5-9b33-b39984e87986.jfif",
+"10fd531a-127c-4ff5-9afa-009a56890cb9.jfif",
+"25cb6522-0b2a-45fa-8856-4a151a66fd88.jfif",
+"27c92005-c657-41d8-ba4b-42e8ca91b9c6.jfif",
+"033bd72f-c7d8-4670-82b7-1047fa0e1171.jfif",
+"35baed52-c3ca-4c42-87ff-9f1101d346a1.jfif",
+"36b764f4-74d4-497b-8051-f08c6d498261.jfif",
+"55e45182-a24e-4197-98cd-0209ca258da3.jfif",
+"62bece44-72a1-4869-bfdf-629938633a84.jfif",
+"70f580c9-22a0-4dfb-9241-b0d2f935f96d.jfif",
+"76a669a2-78ad-4b1a-8a69-1ba73876afd2.jfif",
+"95f766c1-9b95-4edd-b102-af1d01c7cc0b.jfif",
+"96c806a6-2f84-41f0-abff-48a64476879b.jfif",
+"135ab850-4d41-48aa-92f5-ae0ff2b49e8a.jfif",
+"197b8efb-0f1f-408c-bf22-023a47b15b27.jfif",
+"228cad2c-d576-43be-bdfd-792134879185.jfif",
+"251dc263-1dd2-492b-9f98-3d885b6d1961.jfif",
+"258f06bc-76ba-4437-9f43-13bb3adbf0fd.jfif",
+"290cbde9-3c3a-4541-82db-f364d25bb334.jfif",
+"332cbc63-99b6-4d78-ab8c-1336bc682c03.jfif",
+"345d639a-0faf-49c5-bcd7-4c041f2f14ce.jfif",
+"365c4fb4-4076-4333-9fb9-18cd39294cc4.jfif",
+"432b214a-0547-453b-a581-95d0a4639170.jfif",
+"592c3496-9ea5-4356-9ccb-61cec997646d.jfif",
+"852a2dcb-019c-40b1-85d6-c10102ffadda.jfif",
+"893b578c-20d1-4dba-abdc-4db88c13beb5.jfif",
+"898e378e-cbb2-4860-877c-62552299f16e.jfif",
+"900ce656-5c18-4ead-99eb-45dcfe43272a.jfif",
+"994da206-9c0c-4b89-8e94-65c9a3adf20a.jfif",
+"3030faac-8092-47fa-a4aa-330b31eeda18.jfif",
+"8541be41-cc3b-451e-9162-8ae6c1a379bb.jfif",
+"8577b2b5-0313-4d6c-b325-b59385388616.jfif",
+"da689528-6d0e-4a54-be06-9d61cc7251ed.jfif",
+"dadd4f58-6383-4006-8d8b-5550490ac79b.jfif",
+"ddca0824-55e3-4d62-9538-a450ffab0b07.jfif",
+"dec87311-e9cd-4c7a-87bc-68ca6f4a5568.jfif",
+"deda76b0-7b7e-4839-a3d3-269c32394d03.jfif",
+"e4470afd-9132-49be-be08-6a7582a73b2f.jfif",
+"e8738f12-7354-48ec-9163-0b107ade6635.jfif",
+"e168023d-954d-4520-aa17-4639686f2c95.jfif",
+"ed72f5c5-5fff-4b97-badb-e0207ce7d4d0.jfif"
+];
+const products = imageFiles.map((file, idx) => ({
+id: idx + 1,
+name: Сорт №${idx + 1},
+image: images/${file},
+fileCode: file.slice(0, 6)
+}));
+let cart = [];
+function renderCatalog() {
+const grid = document.getElementById('catalogGrid');
+const query = document.getElementById('searchInput').value.trim().toLowerCase();
+grid.innerHTML = '';
+const filtered = products.filter(p =>
+p.name.toLowerCase().includes(query) ||
+String(p.id).includes(query)
+);
+document.getElementById('catalogCounter').textContent = Показано сортов: ${filtered.length} из ${products.length};
+filtered.forEach(item => {
+const inCartCut = cart.some(c => c.id === item.id && c.type === 'Срез');
+const inCartRooted = cart.some(c => c.id === item.id && c.type === 'Укорененный');
+const card = document.createElement('div');
+card.className = 'card';
+card.innerHTML = <div class="card-img-wrap" onclick="openModal('${item.image}')"> <span class="lot-number">№ ${item.id}</span> <img src="${item.image}" alt="${item.name}" loading="lazy"> <span class="zoom-hint">🔍 Увеличить</span> </div> <div class="card-body"> <div> <div class="card-title">${item.name}</div> <div class="card-subtitle">Название и цена указаны на фото</div> </div> <div class="btn-group"> <button class="btn-add ${inCartCut ? 'added' : ''}" onclick="toggleItem(${item.id}, 'Срез')"> ${inCartCut ? '✓ Срез в списке' : '+ В список (Срез)'} </button> <button class="btn-add ${inCartRooted ? 'added' : ''}" onclick="toggleItem(${item.id}, 'Укорененный')"> ${inCartRooted ? '✓ Укорененный в списке' : '+ В список (Укорененный)'} </button> </div> </div>;
+grid.appendChild(card);
+});
+}
+function toggleItem(id, type) {
+const idx = cart.findIndex(c => c.id === id && c.type === type);
+if (idx > -1) {
+cart.splice(idx, 1);
+} else {
+const product = products.find(p => p.id === id);
+cart.push({ id: product.id, name: product.name, type: type, code: product.fileCode });
+}
+renderCatalog();
+renderOrder();
+}
+function renderOrder() {
+const list = document.getElementById('orderList');
+const stickyCount = document.getElementById('stickyCount');
+stickyCount.textContent = cart.length;
+if (cart.length === 0) {
+list.innerHTML = 'Пока ничего не выбрано';
+return;
+}
+list.innerHTML = '';
+cart.forEach((item, index) => {
+const li = document.createElement('li');
+li.innerHTML = <span><strong>${item.name}</strong> — ${item.type} <small style="color:#888">(код фото: ${item.code})</small></span> <button class="remove-btn" onclick="removeItem(${index})">Удалить</button>;
+list.appendChild(li);
+});
+}
+function removeItem(index) {
+cart.splice(index, 1);
+renderCatalog();
+renderOrder();
+}
+function clearOrder() {
+cart = [];
+renderCatalog();
+renderOrder();
+}
+function copyOrder() {
+if (cart.length === 0) {
+alert('Сначала выберите хотя бы один сорт в каталоге!');
+return;
+}
+let text = "🌸 Заказ из каталога декабристов:\n\n";
+cart.forEach((item, i) => {
+text += ${i + 1}. ${item.name} (${item.type}) [фото: ${item.code}]\n;
+});
+navigator.clipboard.writeText(text).then(() => {
+const notice = document.getElementById('copyNotice');
+notice.style.display = 'block';
+setTimeout(() => { notice.style.display = 'none'; }, 4000);
+});
+}
+function openModal(src) {
+document.getElementById('modalImg').src = src;
+document.getElementById('imgModal').classList.add('open');
+}
+function closeModal() {
+document.getElementById('imgModal').classList.remove('open');
+}
+renderCatalog();
+
+
